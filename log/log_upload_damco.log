@@ -1,22 +1,27 @@
-2025-10-04 08:22:21,595 [INFO ]  Step 1: Run open website DAMCO
-2025-10-04 08:22:37,236 [INFO ]  Step 2: Auto login use Username and Password !
-2025-10-04 08:22:39,241 [ERROR]  Not can read data (Line:316|Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+2025-10-06 13:21:34,590 [INFO ]  Step 1: Run open website DAMCO
+2025-10-06 13:21:55,578 [INFO ]  Step 2: Auto login use Username and Password !
+2025-10-06 13:21:57,584 [ERROR]  Not can read data (Line:316|Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=141.0.7390.55); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
 Stacktrace:
-	GetHandleVerifier [0x0x7ff65dd19f25+80677]
-	GetHandleVerifier [0x0x7ff65dd19f80+80768]
-	(No symbol) [0x0x7ff65dac00d5]
-	(No symbol) [0x0x7ff65db088bf]
-	(No symbol) [0x0x7ff65db413d2]
-	(No symbol) [0x0x7ff65db3bb62]
-	(No symbol) [0x0x7ff65db3ac1a]
-	(No symbol) [0x0x7ff65da8a4f5]
-	GetHandleVerifier [0x0x7ff65dff817d+3087741]
-	GetHandleVerifier [0x0x7ff65dff223a+3063354]
-	GetHandleVerifier [0x0x7ff65e0132c5+3198661]
-	GetHandleVerifier [0x0x7ff65dd3412e+187694]
-	GetHandleVerifier [0x0x7ff65dd3b20f+216591]
-	(No symbol) [0x0x7ff65da8949e]
-	GetHandleVerifier [0x0x7ff65e14ebf8+4491256]
+	GetHandleVerifier [0x0x7ff6022c9f25+80677]
+	GetHandleVerifier [0x0x7ff6022c9f80+80768]
+	(No symbol) [0x0x7ff6020702bf]
+	(No symbol) [0x0x7ff60205bee5]
+	(No symbol) [0x0x7ff60208137a]
+	(No symbol) [0x0x7ff6020f8dd6]
+	(No symbol) [0x0x7ff6021192d2]
+	(No symbol) [0x0x7ff6020f12e3]
+	(No symbol) [0x0x7ff6020b9770]
+	(No symbol) [0x0x7ff6020ba5a3]
+	GetHandleVerifier [0x0x7ff6025a817d+3087741]
+	GetHandleVerifier [0x0x7ff6025a223a+3063354]
+	GetHandleVerifier [0x0x7ff6025c32c5+3198661]
+	GetHandleVerifier [0x0x7ff6022e412e+187694]
+	GetHandleVerifier [0x0x7ff6022eb20f+216591]
+	GetHandleVerifier [0x0x7ff6022d2ee4+117476]
+	GetHandleVerifier [0x0x7ff6022d309f+117919]
+	GetHandleVerifier [0x0x7ff6022b91a8+11688]
 	BaseThreadInitThunk [0x0x7ff837e97374+20]
 	RtlUserThreadStart [0x0x7ff8390bcc91+33]
 )

@@ -74,16 +74,16 @@ class DAMCO:
         try:    
             sleep(2)
             Username = self.__browser.get_by_xpath(
-                '//*[@id="ctl00_ContentPlaceHolder1_UsernameTextBox"]')
+                '//*[@id="email"]')
             self.__browser.select_all(Username)
             self.__browser.clear_content(Username)
             self.__browser.input_text(Username, username)
             Password = self.__browser.get_by_xpath(
-                '//*[@id="ctl00_ContentPlaceHolder1_PasswordTextBox"]')
+                '//*[@id="pass"]')
             self.__browser.select_all(Password)
             self.__browser.clear_content(Password)
             self.__browser.input_text(Password, password)
-            self.__browser.click_by_xpath('//*[@id="ctl00_ContentPlaceHolder1_SubmitButton"]')
+            self.__browser.click_by_xpath('//button[@type="submit"]')
             sleep(3)
             self.__browser.get(config.search_url)
             sleep(3)
